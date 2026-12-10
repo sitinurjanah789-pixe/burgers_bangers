@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "name": "Bangers Classic",
+    "category": "classic",
+    "price": 47000,
+    "tag": "BEST SELLER",
+    "description": "Beef patty juicy, cheddar cheese, fresh lettuce, tomato, dan signature sauce.",
+    "image": "assets/bangers-classic.AVIF"
+  },
+  {
+    "id": 2,
+    "name": "Double Trouble",
+    "category": "special",
+    "price": 55000,
+    "tag": "DOUBLE PATTY",
+    "description": "Dua beef patty, double cheese, caramelized onion, dan smoky sauce.",
+    "image": "assets/double-trouble.AVIF"
+  },
+  {
+    "id": 3,
+    "name": "Crispy Chicken",
+    "category": "classic",
+    "price": 49000,
+    "tag": "CRISPY FAVORITE",
+    "description": "Crispy chicken fillet, crunchy lettuce, pickles, dan creamy mayo.",
+    "image": "assets/crispy-chicken.JPG"
+  },
+  {
+    "id": 4,
+    "name": "BBQ Smokehouse",
+    "category": "special",
+    "price": 50000,
+    "tag": "CHEF'S PICK",
+    "description": "Smoky BBQ beef, cheddar, onion rings, dan house BBQ sauce.",
+    "image": "assets/bbq-smokehouse.JPG"
+  },
+  {
+    "id": 5,
+    "name": "Cheese Volcano",
+    "category": "special",
+    "price": 48000,
+    "tag": "CHEESY GOODNESS",
+    "description": "Beef patty dengan limpahan saus keju, lettuce, dan toasted bun.",
+    "image": "assets/cheese-volcano.JPG"
+  },
+  {
+    "id": 6,
+    "name": "Classic Fries",
+    "category": "sides",
+    "price": 35000,
+    "tag": "CRUNCHY",
+    "description": "Kentang goreng renyah dengan taburan bumbu spesial.",
+    "image": "assets/classic-fries.AVIF"
+  },
+  {
+    "id": 7,
+    "name": "Onion Rings",
+    "category": "sides",
+    "price": 45000,
+    "tag": "GOLDEN CRUNCH",
+    "description": "Bawang bombay berbalut tepung renyah, digoreng keemasan.",
+    "image": "assets/onion-rings.JPG"
+  },
+  {
+    "id": 8,
+    "name": "Iced Lemon Tea",
+    "category": "drinks",
+    "price": 38000,
+    "tag": "REFRESHING",
+    "description": "Teh segar dengan lemon, disajikan dingin.",
+    "image": "assets/iced-lemon-tea.JPG"
+  },
+  {
+    "id": 9,
+    "name": "Classic Milkshake",
+    "category": "drinks",
+    "price": 40000,
+    "tag": "SWEET TREAT",
+    "description": "Milkshake creamy dengan pilihan rasa vanilla yang klasik.",
+    "image": "assets/classic-milkshake.JPG"
+  },
+  {
+    "id": 10,
+    "name": "Coca-Cola",
+    "category": "drinks",
+    "price": 32000,
+    "tag": "ICE COLD",
+    "description": "Coca-Cola dingin, teman klasik untuk burger favoritmu.",
+    "image": "assets/coca-cola.JPG"
+  },
+  {
+    "id": 11,
+    "name": "Fresh Orange Juice",
+    "category": "drinks",
+    "price": 37000,
+    "tag": "FRESH JUICE",
+    "description": "Jus jeruk segar dengan rasa manis dan sedikit asam.",
+    "image": "assets/orange-juice.JPG"
+  },
+  {
+    "id": 12,
+    "name": "Fresh Lemonade",
+    "category": "drinks",
+    "price": 35000,
+    "tag": "CITRUS FRESH",
+    "description": "Minuman lemon segar dengan sensasi manis dan asam yang menyegarkan.",
+    "image": "assets/lemonade.JPG"
+  },
+  {
+    "id": 13,
+    "name": "Chicken Nuggets",
+    "category": "sides",
+    "price": 45000,
+    "tag": "CRISPY BITES",
+    "description": "Potongan ayam berbumbu dengan lapisan luar yang renyah.",
+    "image": "assets/nuggets.WEBP"
+  },
+  {
+    "id": 15,
+    "name": "BBQ Chicken Wings",
+    "category": "sides",
+    "price": 50000,
+    "tag": "SAVORY FAVORITE",
+    "description": "Chicken wings dengan balutan saus BBQ bercita rasa gurih dan smoky.",
+    "image": "assets/chicken-wings.JPG"
+  },
+  {
+    "id": 16,
+    "name": "Chili Cheese Fries",
+    "category": "sides",
+    "price": 45000,
+    "tag": "LOADED FRIES",
+    "description": "Kentang goreng dengan saus keju dan topping saus cabai gurih.",
+    "image": "assets/chili-cheese-fries.JPG"
+  }
+]
